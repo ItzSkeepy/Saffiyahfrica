@@ -10,3 +10,57 @@
 .caption-icon-wrap{display:grid;place-items:center;width:22px;height:22px;flex:0 0 22px;color:var(--gold)}.caption-icon-wrap .ui-icon{width:22px;height:22px}.gallery-close .ui-icon{width:18px;height:18px}
 
 .afterschool-form{display:grid;grid-template-columns:.7fr 1.3fr;gap:8%;align-items:start;background:#f2efe7}.afterschool-form-heading{max-width:410px}.afterschool-form-heading h2{font-size:clamp(38px,4.4vw,58px);margin:26px 0 18px}.afterschool-form-heading>p:not(.eyebrow){font-size:12px;line-height:1.9;color:#696b63}.afterschool-embed-wrap{min-height:780px;background:#fff;border:1px solid #dedbd3}.afterschool-embed-wrap iframe{display:block;width:100%;height:780px;border:0;background:#fff}@media(max-width:700px){.afterschool-form{grid-template-columns:1fr;gap:28px}.afterschool-embed-wrap,.afterschool-embed-wrap iframe{min-height:720px;height:720px}}
+
+/* Readability and interaction refinements */
+body{font-size:16px;line-height:1.75}
+.main-nav>a{font-size:13px}
+.brand-name small{font-size:8px}
+.eyebrow{font-size:11px;letter-spacing:1.45px}
+.section-kicker,.card-meta,.contact-card-label{font-size:11px}
+.hero-text,.page-hero>p{font-size:16px;line-height:1.8}
+.hero-note,.hero-index{font-size:11px}
+.button{font-size:13px;min-height:52px}
+.text-link,.under-link{font-size:13px}
+.mission-copy p,.mission-story-copy p,.home-gallery-copy>p,.home-program>div:last-child>p,.program-copy>p,.contact-card>p{font-size:14px;line-height:1.85}
+.mission-copy .lead,.mission-story-copy .lead{font-size:19px;line-height:1.65}
+.values-row{font-size:12px;line-height:1.6}
+.card-body p,.page-actions .card-body p{font-size:14px;line-height:1.75}
+.card-body>a{font-size:13px;min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.gallery-heading>p{font-size:14px;line-height:1.8}
+.gallery-count{font-size:11px}
+.gallery-dialog>p{font-size:12px}
+.contact-card-label,.contact-card-index{font-size:11px}
+.contact-card>p{font-size:13px}
+.program-details{font-size:13px;line-height:1.6}
+.external-note{font-size:11px}
+.site-footer>p,.footer-links a,.copyright{font-size:11px}
+.form-heading{font-size:11px;letter-spacing:1.25px}
+.donation-form fieldset legend{font-size:14px;line-height:1.5}
+.donation-option{min-height:68px;padding:13px 14px;gap:14px}
+.donation-option b{font-size:13px;line-height:1.4}
+.donation-option small{font-size:11px;line-height:1.45}
+.form-fields label,.message-label{font-size:13px;line-height:1.5;font-weight:600}
+.donation-form input:not([type=radio]),.donation-form textarea{font-size:14px;min-height:48px;padding:13px 14px}
+.donation-form textarea{min-height:112px;line-height:1.6}
+.donation-form ::placeholder{font-size:13px}
+.form-submit-row{gap:20px;flex-wrap:wrap}
+.form-footnote{font-size:11px;line-height:1.5}
+.form-feedback{font-size:13px;line-height:1.6}
+.main-nav>a,.button,.donation-option,.gallery-item,.gallery-close{touch-action:manipulation}
+.main-nav>a:focus-visible,.button:focus-visible,.text-link:focus-visible,.under-link:focus-visible,.card-body>a:focus-visible,.footer-links a:focus-visible,.contact-card-value:focus-visible,.donation-form input:not([type=radio]):focus-visible,.donation-form textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.donation-option:hover{border-color:#b9ad99;background:#fff}
+@media(max-width:700px){
+  body{font-size:16px}
+  .main-nav>a{font-size:15px;min-height:44px;display:flex;align-items:center}
+  .page-hero>p{font-size:15px}
+  .hero-text{font-size:16px}
+  .home-gallery-copy>p,.home-program>div:last-child>p,.mission-copy p,.mission-story-copy p,.program-copy>p{font-size:15px}
+  .card-body p,.page-actions .card-body p{font-size:15px}
+  .donation-form fieldset legend{font-size:15px}
+  .donation-option b{font-size:14px}
+  .donation-option small{font-size:12px}
+  .form-fields label,.message-label{font-size:14px}
+  .form-footnote{font-size:12px}
+  .site-footer>p,.footer-links a,.copyright{font-size:12px}
+  .contact-card>p{font-size:14px}
+}
