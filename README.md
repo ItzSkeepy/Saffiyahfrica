@@ -1,6 +1,8 @@
 # Saffiyahfrica
 
-Site vitrine statique de Saffiyahfrica Inc., prêt à être publié sur GitHub Pages.
+Site vitrine statique de Saffiyahfrica Inc., prêt à être publié sur GitHub Pages. Le site affiche le français lorsque le navigateur est en français, et l’anglais dans les autres cas.
+
+La galerie réunit les photos fournies dans `Imgs`. Elles sont copiées dans `public/images/gallery` pour être servies avec le site.
 
 ## Publication
 
