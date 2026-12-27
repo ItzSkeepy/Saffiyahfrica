@@ -64,3 +64,22 @@ body{font-size:16px;line-height:1.75}
   .site-footer>p,.footer-links a,.copyright{font-size:12px}
   .contact-card>p{font-size:14px}
 }
+
+.board-visual{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:8%;padding-top:24px;padding-bottom:84px;background:#f2efe7}
+.board-photo{height:clamp(300px,40vw,520px);overflow:hidden;background:#dedbd3}
+.board-photo img{object-position:center 52%}
+.board-visual-copy{max-width:470px}
+.board-visual-copy h2{font-size:clamp(38px,4.5vw,60px);margin:27px 0 18px}
+.board-visual-copy>p:last-child{font-size:15px;line-height:1.85;color:#696b63}
+.board-section{padding-top:88px;padding-bottom:96px}
+.board-section-heading{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:38px}
+.board-section-heading h2{font-size:clamp(40px,5vw,64px);margin:23px 0 0}
+.board-section-heading>p{max-width:340px;color:#696b63;font-size:14px;line-height:1.8;margin:0 2% 8px 0}
+.board-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.board-card{min-height:205px;padding:25px 25px 23px;background:#f2efe7;border-top:2px solid #b99a6a}
+.board-role{margin:0 0 17px;color:#927342;font-size:11px;font-weight:700;letter-spacing:1.4px}
+.board-card h3{margin:0 0 8px;font:600 clamp(18px,2vw,22px)/1.25 var(--display);letter-spacing:-.55px}
+.board-org{margin:0;color:#4e5149;font-size:14px}
+.board-tenure{margin:14px 0 0;color:#77796f;font-size:12px}
+@media(max-width:900px){.board-visual{gap:5%}.board-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.board-visual{grid-template-columns:1fr;gap:27px;padding-top:12px;padding-bottom:62px}.board-photo{height:clamp(250px,70vw,390px)}.board-visual-copy h2{font-size:42px;letter-spacing:-2px}.board-visual-copy>p:last-child{font-size:15px}.board-section{padding-top:66px;padding-bottom:68px}.board-section-heading{display:block;margin-bottom:28px}.board-section-heading h2{font-size:42px;letter-spacing:-2px}.board-section-heading>p{margin:18px 0 0;font-size:14px}.board-grid{grid-template-columns:1fr;gap:11px}.board-card{min-height:0;padding:21px 22px}.board-role{margin-bottom:12px}}
