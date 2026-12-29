@@ -18,11 +18,11 @@ const icons = {
 const iconMarkup = (name, extraClasses = '') => `<svg class="ui-icon icon-${name} ${extraClasses}" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name] || icons.arrow}</svg>`;
 
 const navLabels = isEnglish
-  ? { about: 'About', mission: 'Our mission', actions: 'Our work', gallery: 'Gallery', program: 'Program', contact: 'Contact', donate: 'Donate' }
-  : { about: 'À propos', mission: 'Notre mission', actions: 'Nos actions', gallery: 'Galerie', program: 'Programme', contact: 'Contact', donate: 'Faire un don' };
+  ? { about: 'About', mission: 'Our mission', actions: 'Our work', gallery: 'Gallery', program: 'Program', jobs: 'Jobs', contact: 'Contact', donate: 'Donate' }
+  : { about: 'À propos', mission: 'Notre mission', actions: 'Nos actions', gallery: 'Galerie', program: 'Programme', jobs: 'Jobs', contact: 'Contact', donate: 'Faire un don' };
 const navItems = [
   ['about', 'about.html'], ['mission', 'mission.html'], ['actions', 'actions.html'], ['gallery', 'galerie.html'],
-  ['program', 'programme.html'], ['contact', 'contact.html'], ['donate', 'don.html'],
+  ['program', 'programme.html'], ['jobs', 'jobs.html'], ['contact', 'contact.html'], ['donate', 'don.html'],
 ];
 const page = document.body.dataset.page || 'home';
 const menuButtonLabel = isEnglish ? 'Open menu' : 'Ouvrir le menu';
@@ -52,6 +52,7 @@ const pageTitles = {
   actions: ['Saffiyahfrica — Our work', 'Saffiyahfrica — Nos actions'],
   gallery: ['Saffiyahfrica — Gallery', 'Saffiyahfrica — Galerie'],
   program: ['Saffiyahfrica — After-school program', 'Saffiyahfrica — Programme périscolaire'],
+  jobs: ['Saffiyahfrica — Jobs', 'Saffiyahfrica — Emplois'],
   contact: ['Saffiyahfrica — Contact', 'Saffiyahfrica — Contact'],
   donate: ['Saffiyahfrica — Donate', 'Saffiyahfrica — Faire un don'],
 };
@@ -62,6 +63,7 @@ const descriptions = {
   actions: ['Explore Saffiyahfrica programs in education, technology, health and mentorship.', 'Découvrez les actions de Saffiyahfrica en éducation, technologie, santé et mentorat.'],
   gallery: ['Moments from the life and work of Saffiyahfrica.', 'Quelques instants de la vie et des actions de Saffiyahfrica.'],
   program: ['Learn about the after-school program and the resources offered by After School Programs.', 'Découvrez le programme périscolaire et les ressources proposées par After School Programs.'],
+  jobs: ['Explore current job opportunities shared by Saffiyahfrica on Indeed.', 'Découvrez les offres d’emploi partagées par Saffiyahfrica sur Indeed.'],
   contact: ['Contact Saffiyahfrica by phone or email.', 'Contactez Saffiyahfrica par téléphone ou par e-mail.'],
   donate: ['Support Saffiyahfrica with a financial gift, school supplies or clothing.', 'Soutenez Saffiyahfrica par un don financier, des fournitures scolaires ou des vêtements.'],
 };
