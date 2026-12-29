@@ -106,7 +106,5 @@ body{font-size:16px;line-height:1.75}
 @media(max-width:700px){.jobs-section{padding-top:20px;padding-bottom:62px}.jobs-heading{display:block;margin-bottom:24px}.jobs-heading h2,.jobs-recruiter h2{font-size:42px;letter-spacing:-2px}.jobs-heading>p{margin:16px 0 0;font-size:14px}.jobs-grid{grid-template-columns:1fr;gap:12px}.job-card{min-height:245px;padding:23px}.job-card>div>p:last-child{font-size:15px}.jobs-recruiter{grid-template-columns:1fr;gap:26px;padding-top:58px;padding-bottom:58px}.jobs-recruiter>div:first-child>p:last-child{font-size:15px}.recruiter-links>a{font-size:14px}}
 
 .board-visual-copy h2,.board-section-heading h2,.jobs-heading h2,.jobs-recruiter h2{letter-spacing:-1.3px;line-height:1.18;text-wrap:balance}
-.job-photo{width:100%;height:clamp(175px,21vw,245px);overflow:hidden;background:#dedbd3}
-.job-photo img{object-position:center 48%}
 .job-card{gap:18px}
-@media(max-width:700px){.board-visual-copy h2,.board-section-heading h2,.jobs-heading h2,.jobs-recruiter h2{letter-spacing:-1px;line-height:1.18}.job-photo{height:220px}.job-card{gap:16px}}
+@media(max-width:700px){.board-visual-copy h2,.board-section-heading h2,.jobs-heading h2,.jobs-recruiter h2{letter-spacing:-1px;line-height:1.18}.job-card{gap:16px}}
